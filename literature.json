@@ -1,6 +1,6 @@
 {
   "source": "Wikidata (CC0)",
-  "count": 17508,
+  "count": 17521,
   "literature": [
     {
       "name": "A. Augustin-Thierry",
@@ -7441,6 +7441,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q106686675",
       "wikipedia": "https://fr.wikipedia.org/wiki/Alexis_Talvande",
+      "website": ""
+    },
+    {
+      "name": "Alfred Adam",
+      "categories": [
+        "Auteurs",
+        "Dramaturges"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q2834938",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Alfred_Adam",
       "website": ""
     },
     {
@@ -18159,6 +18169,16 @@
       "website": ""
     },
     {
+      "name": "Arash Ahmadzadeh",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142095515",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Arash_Ahmadzadeh",
+      "website": "https://www.arashahmadzadeh.com"
+    },
+    {
       "name": "Araxie Toutghalian",
       "categories": [
         "Auteurs"
@@ -26593,6 +26613,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q982053",
       "wikipedia": "https://fr.wikipedia.org/wiki/Carmontelle",
+      "website": ""
+    },
+    {
+      "name": "Carole Delporte",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142104407",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -37906,6 +37936,16 @@
       "website": ""
     },
     {
+      "name": "Colette Rossant",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q5144711",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Colette Seghers",
       "categories": [
         "Auteurs",
@@ -43104,6 +43144,15 @@
       "wikidata": "https://www.wikidata.org/wiki/Q52339761",
       "wikipedia": "",
       "website": ""
+    },
+    {
+      "name": "Dominique Henneresse",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q33112116",
+      "wikipedia": "",
+      "website": "http://www.livre-medailles-vatican.fr"
     },
     {
       "name": "Dominique Jameux",
@@ -48789,7 +48838,7 @@
         "Romanciers"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q111586937",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Moret",
       "website": ""
     },
     {
@@ -65312,6 +65361,15 @@
       "website": ""
     },
     {
+      "name": "Gilles Maheu",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q3106367",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Gilles_Maheu",
+      "website": ""
+    },
+    {
       "name": "Gilles Martin-Chauffier",
       "categories": [
         "Auteurs",
@@ -65704,6 +65762,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q55626837",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Giuliano Da Empoli",
+      "categories": [
+        "Auteurs",
+        "Essayistes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q5565244",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Giuliano_da_Empoli",
       "website": ""
     },
     {
@@ -69612,16 +69680,6 @@
       "website": ""
     },
     {
-      "name": "Hamid Skif",
-      "categories": [
-        "Auteurs",
-        "Poètes"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q108655101",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Hamid_Skif",
-      "website": ""
-    },
-    {
       "name": "Hamza Abuhamdia",
       "categories": [
         "Auteurs",
@@ -69937,18 +69995,6 @@
       "wikidata": "https://www.wikidata.org/wiki/Q3129200",
       "wikipedia": "https://fr.wikipedia.org/wiki/Hector-L%C3%A9onard_de_Sainte-Colombe_de_L%27Aub%C3%A9pin",
       "website": ""
-    },
-    {
-      "name": "Heinrich Heine",
-      "categories": [
-        "Auteurs",
-        "Dramaturges",
-        "Essayistes",
-        "Poètes"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q44403",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Heinrich_Heine",
-      "website": "https://www.deutsche-biographie.de/gnd118548018.html#ndbcontent"
     },
     {
       "name": "Heinz Wismann",
@@ -77539,6 +77585,17 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3155465",
       "wikipedia": "https://fr.wikipedia.org/wiki/Isma%C3%BFl_Urbain",
+      "website": ""
+    },
+    {
+      "name": "Issa Makhlouf",
+      "categories": [
+        "Auteurs",
+        "Poètes",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q3155680",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Issa_Makhlouf",
       "website": ""
     },
     {
@@ -95121,7 +95178,7 @@
         "Auteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q1368234",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Pierre_Danel",
       "website": "http://www.jeanpierredanel.com/"
     },
     {
@@ -97262,6 +97319,16 @@
       "wikidata": "https://www.wikidata.org/wiki/Q11927460",
       "wikipedia": "",
       "website": ""
+    },
+    {
+      "name": "Jeremias Nussbaum",
+      "categories": [
+        "Auteurs",
+        "Dramaturges"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q3177293",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jeremias_Nussbaum",
+      "website": "https://jeremiasnussbaum.com/en"
     },
     {
       "name": "Jeremy Lamri",
@@ -110609,7 +110676,7 @@
         "Poètes"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q761705",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Hyacinthe_Bouilhet",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Bouilhet",
       "website": ""
     },
     {
@@ -111216,7 +111283,8 @@
     {
       "name": "Louise Moaty",
       "categories": [
-        "Auteurs"
+        "Auteurs",
+        "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q84348033",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louise_Moaty",
@@ -117153,6 +117221,16 @@
       "website": ""
     },
     {
+      "name": "Marc Semenoff",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q18117897",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Marc_Semenoff",
+      "website": ""
+    },
+    {
       "name": "Marc Sonal",
       "categories": [
         "Auteurs",
@@ -118941,7 +119019,7 @@
         "Poètes"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3291264",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Marianna_Abgrall",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -122047,6 +122125,16 @@
       "wikidata": "https://www.wikidata.org/wiki/Q3293668",
       "wikipedia": "https://fr.wikipedia.org/wiki/Marion_Sigaut",
       "website": "http://www.marionsigaut.fr"
+    },
+    {
+      "name": "Marion Siéfert",
+      "categories": [
+        "Auteurs",
+        "Dramaturges"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q109044452",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Marion_Si%C3%A9fert",
+      "website": "https://marionsiefert.com/"
     },
     {
       "name": "Marion Stoufflet",
@@ -126161,16 +126249,6 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q2377429",
       "wikipedia": "https://fr.wikipedia.org/wiki/Maxime_Pr%C3%A9aud",
-      "website": ""
-    },
-    {
-      "name": "Maxime Ravel",
-      "categories": [
-        "Auteurs",
-        "Traducteurs"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q115396311",
-      "wikipedia": "",
       "website": ""
     },
     {
@@ -134783,6 +134861,7 @@
       "name": "Noëlle Michel",
       "categories": [
         "Auteurs",
+        "Romanciers",
         "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q117210410",
@@ -137083,6 +137162,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q110617286",
       "wikipedia": "https://fr.wikipedia.org/wiki/Pascale_Daniel-Lacombe",
+      "website": ""
+    },
+    {
+      "name": "Pascale de Bourgoing",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q93430847",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -143554,6 +143643,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q18222105",
       "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Renard",
+      "website": ""
+    },
+    {
+      "name": "Philippe Safavi",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112469399",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -154837,6 +154936,16 @@
       "website": ""
     },
     {
+      "name": "Robert Frescher",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142087729",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Robert Ganzo",
       "categories": [
         "Auteurs",
@@ -156784,6 +156893,15 @@
       "website": ""
     },
     {
+      "name": "Romain Katchavenda",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q141695452",
+      "wikipedia": "",
+      "website": "https://www.rk-sport-performance.com"
+    },
+    {
       "name": "Romain Le Testu",
       "categories": [
         "Auteurs",
@@ -158447,6 +158565,19 @@
       "wikidata": "https://www.wikidata.org/wiki/Q65128141",
       "wikipedia": "https://fr.wikipedia.org/wiki/Samira_El_Ayachi",
       "website": "http://samiraelayachi.com/"
+    },
+    {
+      "name": "Samuel Beckett",
+      "categories": [
+        "Auteurs",
+        "Dramaturges",
+        "Poètes",
+        "Romanciers",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q37327",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Samuel_Beckett",
+      "website": "http://samuel-beckett.net"
     },
     {
       "name": "Samuel ben Moses ibn Tibbon",
@@ -161800,7 +161931,7 @@
         "Romanciers"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q126715766",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Ledien",
       "website": "https://www.stephaneledien.com"
     },
     {
@@ -163639,6 +163770,15 @@
       "wikidata": "https://www.wikidata.org/wiki/Q130549288",
       "wikipedia": "",
       "website": ""
+    },
+    {
+      "name": "Sébastien Zimmer",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142120238",
+      "wikipedia": "",
+      "website": "https://sebzimmer.com"
     },
     {
       "name": "Sébastien-Charles Leconte",
@@ -175779,19 +175919,6 @@
       "wikidata": "https://www.wikidata.org/wiki/Q105903917",
       "wikipedia": "",
       "website": ""
-    },
-    {
-      "name": "Éric-Emmanuel Schmitt",
-      "categories": [
-        "Auteurs",
-        "Dramaturges",
-        "Nouvellistes",
-        "Romanciers",
-        "Traducteurs"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q287828",
-      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89ric-Emmanuel_Schmitt",
-      "website": "https://www.eric-emmanuel-schmitt.com"
     },
     {
       "name": "Érick Seinandre",
