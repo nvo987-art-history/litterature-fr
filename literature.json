@@ -1,6 +1,6 @@
 {
   "source": "Wikidata (CC0)",
-  "count": 17868,
+  "count": 17914,
   "literature": [
     {
       "name": "A. Augustin-Thierry",
@@ -125,16 +125,6 @@
         "Dramaturges"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q112624867",
-      "wikipedia": "",
-      "website": ""
-    },
-    {
-      "name": "A. Petit-Mangin",
-      "categories": [
-        "Auteurs",
-        "Dramaturges"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q133040568",
       "wikipedia": "",
       "website": ""
     },
@@ -1723,6 +1713,16 @@
       "website": ""
     },
     {
+      "name": "Adrian Niculescu",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q24525278",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Adriana Paternoga-Mallet",
       "categories": [
         "Auteurs",
@@ -2900,6 +2900,16 @@
         "Dramaturges"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q112624942",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Aimé Marcoz d’Ècle",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q25696914",
       "wikipedia": "",
       "website": ""
     },
@@ -5095,6 +5105,16 @@
         "Dramaturges"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q111530909",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Albert Lapraz",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q110299698",
       "wikipedia": "",
       "website": ""
     },
@@ -7892,6 +7912,16 @@
       "website": ""
     },
     {
+      "name": "Alfred Desservettaz",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142455885",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Alfred Droin",
       "categories": [
         "Auteurs",
@@ -8506,7 +8536,8 @@
     {
       "name": "Alice Déon",
       "categories": [
-        "Auteurs"
+        "Auteurs",
+        "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q48460741",
       "wikipedia": "",
@@ -10065,6 +10096,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q15615042",
       "wikipedia": "https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_de_Pastoret",
+      "website": ""
+    },
+    {
+      "name": "Amédée de Tissot",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q101044823",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -12330,7 +12371,7 @@
         "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q4260364",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Lef%C3%A8vre_%28anthropologue%29",
       "website": ""
     },
     {
@@ -13071,6 +13112,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q110490125",
       "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "André Ruyters",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q523381",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Ruyters",
       "website": ""
     },
     {
@@ -16831,7 +16882,8 @@
       "name": "Antoine de La Salle",
       "categories": [
         "Auteurs",
-        "Essayistes"
+        "Essayistes",
+        "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q26722146",
       "wikipedia": "https://fr.wikipedia.org/wiki/Antoine_de_La_Salle_%28philosophe%29",
@@ -20366,6 +20418,16 @@
       "website": ""
     },
     {
+      "name": "August de Margon",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q13417571",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "August Hermann Ewerbeck",
       "categories": [
         "Auteurs",
@@ -20729,16 +20791,6 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3168910",
       "wikipedia": "https://fr.wikipedia.org/wiki/Auguste_de_Labou%C3%AFsse-Rochefort",
-      "website": ""
-    },
-    {
-      "name": "Auguste de Margon",
-      "categories": [
-        "Auteurs",
-        "Poètes"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q120636117",
-      "wikipedia": "",
       "website": ""
     },
     {
@@ -22400,6 +22452,16 @@
       "website": ""
     },
     {
+      "name": "Babou B'Jalah",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q113243493",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Babouillec",
       "categories": [
         "Auteurs",
@@ -23809,7 +23871,7 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q87338784",
       "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Grasset_%28%C3%A9crivain%29",
-      "website": ""
+      "website": "https://bernardgrasset.fr/"
     },
     {
       "name": "Bernard Grillet",
@@ -24752,6 +24814,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q2899517",
       "wikipedia": "https://fr.wikipedia.org/wiki/Bertrand_Ferrier",
+      "website": ""
+    },
+    {
+      "name": "Bertrand Fillaudeau",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q118116907",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -26186,7 +26258,7 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q29452063",
       "wikipedia": "",
-      "website": "https://onhumantrace.hypotheses.org/"
+      "website": ""
     },
     {
       "name": "Béatrice Hammer",
@@ -26298,6 +26370,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q19630540",
       "wikipedia": "https://fr.wikipedia.org/wiki/B%C3%A9n%C3%A9dict-Henry_R%C3%A9voil",
+      "website": ""
+    },
+    {
+      "name": "Bénédicte Bonnet",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q118466873",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -27648,6 +27730,16 @@
         "Poètes"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q11294358",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Catherine Albertini",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112463451",
       "wikipedia": "",
       "website": ""
     },
@@ -29192,6 +29284,16 @@
       "website": ""
     },
     {
+      "name": "Charles Collombat",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142455703",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Charles Collé",
       "categories": [
         "Auteurs",
@@ -30180,6 +30282,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q67373558",
       "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Fegdal",
+      "website": ""
+    },
+    {
+      "name": "Charles Ferroud",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q106046997",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -34995,6 +35107,16 @@
       "website": ""
     },
     {
+      "name": "Christophe Prudhomme",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q117817870",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Christophe Richer",
       "categories": [
         "Auteurs",
@@ -39457,6 +39579,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3009168",
       "wikipedia": "https://fr.wikipedia.org/wiki/Cyrille_Rigaud",
+      "website": ""
+    },
+    {
+      "name": "Cyrille Wilczkowski",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q111502284",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -49868,6 +50000,16 @@
       "website": ""
     },
     {
+      "name": "Eugène Rabiet",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142407487",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Eugène Rhullier",
       "categories": [
         "Auteurs",
@@ -50580,6 +50722,15 @@
       "wikidata": "https://www.wikidata.org/wiki/Q553092",
       "wikipedia": "https://fr.wikipedia.org/wiki/Eyal_Sivan",
       "website": "http://www.eyalsivan.info"
+    },
+    {
+      "name": "F. Bianconi",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q115970185",
+      "wikipedia": "",
+      "website": ""
     },
     {
       "name": "F. Couturier",
@@ -57587,6 +57738,15 @@
       "website": ""
     },
     {
+      "name": "Françoise de Guibert",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q115964232",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Françoise De Luca",
       "categories": [
         "Auteurs",
@@ -62264,6 +62424,16 @@
       "website": ""
     },
     {
+      "name": "Geneviève Vidal de Guillebon",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112860681",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Genie Godula",
       "categories": [
         "Auteurs",
@@ -63925,6 +64095,16 @@
       "website": ""
     },
     {
+      "name": "Georges Kerbœuf",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q25696916",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Georges L'Hôte",
       "categories": [
         "Auteurs"
@@ -65485,6 +65665,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3104412",
       "wikipedia": "https://fr.wikipedia.org/wiki/Gervais_Charpentier",
+      "website": ""
+    },
+    {
+      "name": "Gesner Rafina",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q116274141",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -67165,6 +67355,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q108916270",
       "wikipedia": "https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Huck",
+      "website": ""
+    },
+    {
+      "name": "Grégory Quenet",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112554368",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -83427,7 +83627,7 @@
       "website": ""
     },
     {
-      "name": "Jane Sautière‎",
+      "name": "Jane Sautière",
       "categories": [
         "Auteurs",
         "Romanciers"
@@ -98792,6 +98992,16 @@
       "website": ""
     },
     {
+      "name": "Jeanne Zöbelein",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q113725496",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Jeanne-Françoise de Lavau",
       "categories": [
         "Auteurs",
@@ -100592,6 +100802,16 @@
       "website": ""
     },
     {
+      "name": "Joseph Dulaud",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142456224",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Joseph Déjacque",
       "categories": [
         "Auteurs",
@@ -100663,6 +100883,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3184951",
       "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_Folliet",
+      "website": ""
+    },
+    {
+      "name": "Joseph Fontaine",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q25696915",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -100740,6 +100970,16 @@
         "Auteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q87466168",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Joseph Grivel",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q120329744",
       "wikipedia": "",
       "website": ""
     },
@@ -101172,6 +101412,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3185586",
       "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_Rousse",
+      "website": ""
+    },
+    {
+      "name": "Joseph Rousseau",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142455971",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -101973,7 +102223,7 @@
         "Dramaturges"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q710019",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Jos%C3%A9phin_Peladan",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Jos%C3%A9phin_P%C3%A9ladan",
       "website": ""
     },
     {
@@ -104569,6 +104819,16 @@
       "website": ""
     },
     {
+      "name": "Julie Martinez",
+      "categories": [
+        "Auteurs",
+        "Essayistes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q130336036",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Julie Molé",
       "categories": [
         "Auteurs",
@@ -105147,6 +105407,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q18579065",
       "wikipedia": "https://fr.wikipedia.org/wiki/Julien_Vocance",
+      "website": ""
+    },
+    {
+      "name": "Julien-Jacques Moutonnet-Clairfons",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q106921243",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Julien-Jacques_Moutonnet-Clairfons",
       "website": ""
     },
     {
@@ -105851,6 +106121,16 @@
       "website": ""
     },
     {
+      "name": "Jérôme Loubaresse",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q118407263",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Jérôme Loubry",
       "categories": [
         "Auteurs",
@@ -106000,7 +106280,7 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3191083",
       "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Touzalin",
-      "website": "http://touzalin.pagesperso-orange.fr"
+      "website": ""
     },
     {
       "name": "Jérôme-Balthazar Levée",
@@ -110337,6 +110617,16 @@
       "website": ""
     },
     {
+      "name": "Louis de Langle",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q123461401",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Louis de Launay",
       "categories": [
         "Auteurs",
@@ -110444,6 +110734,16 @@
         "Poètes"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q60745387",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Louis de Trogoff de Kerbiguet",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q120646155",
       "wikipedia": "",
       "website": ""
     },
@@ -110671,6 +110971,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3261850",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Espinassous",
+      "website": ""
+    },
+    {
+      "name": "Louis Eynard",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142417216",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Eynard",
       "website": ""
     },
     {
@@ -112162,6 +112472,16 @@
       "website": ""
     },
     {
+      "name": "Louis Terrier",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142454945",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Louis Theureau",
       "categories": [
         "Auteurs"
@@ -112179,6 +112499,15 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3263181",
       "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Thomas_%28%C3%A9crivain%29",
+      "website": ""
+    },
+    {
+      "name": "Louis Thomas Achille",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q115286250",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Thomas_Achille",
       "website": ""
     },
     {
@@ -115111,6 +115440,16 @@
       "website": ""
     },
     {
+      "name": "Ludovic Jan",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q120259935",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Ludovic Janvier",
       "categories": [
         "Auteurs",
@@ -116686,6 +117025,15 @@
       "website": ""
     },
     {
+      "name": "Léon Sentupéry",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q115963723",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Léon Sichler",
       "categories": [
         "Auteurs",
@@ -116764,6 +117112,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3271348",
       "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A9on_Thiess%C3%A9",
+      "website": ""
+    },
+    {
+      "name": "Léon Tonnelier",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112489009",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -120087,6 +120445,16 @@
       "website": ""
     },
     {
+      "name": "Marcel Decremps",
+      "categories": [
+        "Auteurs",
+        "Essayistes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q19758038",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Marcel Drouet",
       "categories": [
         "Auteurs",
@@ -120869,6 +121237,16 @@
       "wikidata": "https://www.wikidata.org/wiki/Q280547",
       "wikipedia": "https://fr.wikipedia.org/wiki/Margot_Anand",
       "website": "http://www.margotanand.com/"
+    },
+    {
+      "name": "Margot Nguyen-Béraud",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112513121",
+      "wikipedia": "",
+      "website": ""
     },
     {
       "name": "Marguerin Le Louvier",
@@ -130578,6 +130956,15 @@
       "website": ""
     },
     {
+      "name": "Michel Goossens",
+      "categories": [
+        "Auteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112511934",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Michel Goujon",
       "categories": [
         "Auteurs",
@@ -135406,16 +135793,6 @@
       "website": ""
     },
     {
-      "name": "Nicolas Bérauld",
-      "categories": [
-        "Auteurs",
-        "Traducteurs"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q12901205",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_B%C3%A9rauld",
-      "website": ""
-    },
-    {
       "name": "Nicolas Cammaille-Saint-Aubin",
       "categories": [
         "Auteurs",
@@ -135586,6 +135963,16 @@
       "wikidata": "https://www.wikidata.org/wiki/Q3340965",
       "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_de_P%C3%A9chantr%C3%A9",
       "website": ""
+    },
+    {
+      "name": "Nicolas Delange",
+      "categories": [
+        "Auteurs",
+        "Essayistes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q142439129",
+      "wikipedia": "",
+      "website": "https://www.nicolasdelange.fr"
     },
     {
       "name": "Nicolas Deneschau",
@@ -136635,15 +137022,6 @@
       "website": "https://nicole-giroud.fr"
     },
     {
-      "name": "Nicole Gonthier",
-      "categories": [
-        "Auteurs"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q3341051",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Nicole_Gonthier",
-      "website": ""
-    },
-    {
       "name": "Nicole Lapierre",
       "categories": [
         "Auteurs",
@@ -137585,6 +137963,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3345942",
       "wikipedia": "https://fr.wikipedia.org/wiki/No%C3%ABlle_Renaude",
+      "website": ""
+    },
+    {
+      "name": "Noëmi Lesbazeilles Souvestre",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q116263843",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -140641,6 +141029,16 @@
       "website": ""
     },
     {
+      "name": "Patrick Guelpa",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112479994",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Patrick Hersant",
       "categories": [
         "Auteurs",
@@ -141398,7 +141796,8 @@
       "categories": [
         "Auteurs",
         "Dramaturges",
-        "Poètes"
+        "Poètes",
+        "Romanciers"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q15969802",
       "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Bilhaud",
@@ -142528,6 +142927,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q25659050",
       "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Greveillac",
+      "website": ""
+    },
+    {
+      "name": "Paul Grimblot",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q17351673",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -148634,6 +149043,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q16028097",
       "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Ducrozet",
+      "website": ""
+    },
+    {
+      "name": "Pierre Duplay",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q120163195",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -162495,16 +162914,6 @@
       "website": ""
     },
     {
-      "name": "Serge Dumont",
-      "categories": [
-        "Auteurs",
-        "Essayistes"
-      ],
-      "wikidata": "https://www.wikidata.org/wiki/Q7453300",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Serge_Dumont",
-      "website": ""
-    },
-    {
       "name": "Serge Elisseeff",
       "categories": [
         "Auteurs",
@@ -164201,7 +164610,7 @@
         "Traducteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q59529851",
-      "wikipedia": "",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Sophie_Laffitte",
       "website": ""
     },
     {
@@ -168074,6 +168483,16 @@
         "Auteurs"
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q124845938",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
+      "name": "Thierry-Pierre Clément",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112555749",
       "wikipedia": "",
       "website": ""
     },
@@ -172823,6 +173242,16 @@
       "website": "https://wilfriedsalome.wordpress.com/"
     },
     {
+      "name": "Wilhelm Gengenbach",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q42349322",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Wilhelm_Gengenbach",
+      "website": ""
+    },
+    {
       "name": "William Busnach",
       "categories": [
         "Auteurs",
@@ -173694,6 +174123,16 @@
       "website": ""
     },
     {
+      "name": "Yann Miralles",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q115245012",
+      "wikipedia": "",
+      "website": ""
+    },
+    {
       "name": "Yann Moix",
       "categories": [
         "Auteurs",
@@ -174490,6 +174929,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q3573664",
       "wikipedia": "https://fr.wikipedia.org/wiki/Yves_Gauthier",
+      "website": ""
+    },
+    {
+      "name": "Yves Grafmeyer",
+      "categories": [
+        "Auteurs",
+        "Traducteurs"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q112541268",
+      "wikipedia": "",
       "website": ""
     },
     {
@@ -176146,6 +176595,16 @@
       ],
       "wikidata": "https://www.wikidata.org/wiki/Q21511852",
       "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Lafargue",
+      "website": ""
+    },
+    {
+      "name": "Édouard Lamourère",
+      "categories": [
+        "Auteurs",
+        "Poètes"
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q12948716",
+      "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Lamour%C3%A8re",
       "website": ""
     },
     {
